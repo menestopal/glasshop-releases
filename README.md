@@ -6,7 +6,7 @@ tüm ayarlar düzenlenebilir ve canlı güncellenir. Bu depoda kaynak kod yok, y
 
 ## İndir
 
-**[glasshop-1.1.0.ccx](https://github.com/menestopal/glasshop-releases/releases/download/v1.1.0/glasshop-1.1.0.ccx)** (sürüm 1.1.0)
+**[glasshop-1.1.1.ccx](https://github.com/menestopal/glasshop-releases/releases/download/v1.1.1/glasshop-1.1.1.ccx)** (sürüm 1.1.1)
 
 Her zaman en son sürüme giden bağlantı: https://github.com/menestopal/glasshop-releases/releases/latest
 
